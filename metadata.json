@@ -1,0 +1,5 @@
+{
+  "name": "AutoCaption AI",
+  "description": "Automatically generate and embed metadata captions for your local image folders using Gemini AI.",
+  "requestFramePermissions": []
+}
